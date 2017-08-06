@@ -63,26 +63,28 @@ ls -l ../output/CustomLanguageNameGroovy
 #--------------------------------------------------
 # server
 #--------------------------------------------------
+url="localhost:8080"
+
 # 起動
 ./server start
-curl localhost:8081 > /dev/null
+curl "${url}" > /dev/null
 echo $?
 
 # 重複起動
 ./server start
 echo $?
 
-curl localhost:8081 > /dev/null
+curl "${url}" > /dev/null
 echo $?
 
 # restart
 ./server restart
-curl localhost:8081 > /dev/null
+curl "${url}" > /dev/null
 echo $?
 
 # 停止
 ./server stop
-curl localhost:8081 > /dev/null
+curl "${url}" > /dev/null
 echo $?
 
 # 停止済み
@@ -93,7 +95,7 @@ echo $?
 ./server restart
 echo $?
 
-curl localhost:8081 > /dev/null
+curl "${url}" > /dev/null
 echo $?
 
 # 終了
