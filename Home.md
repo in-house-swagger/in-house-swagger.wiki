@@ -1,15 +1,13 @@
 # build sources
 
 ``` bash
-cd build
-./build-product.sh
+build/build-product.sh
 
 ```
 
 # build　docs
 
 ``` bash
-cd build
-./build-docs.sh
+build/build-docs.sh
 
 ```
