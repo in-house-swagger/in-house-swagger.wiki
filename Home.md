@@ -1,11 +1,11 @@
-# build sources
+# build
 
 ``` bash
 build/build-product.sh
 
 ```
 
-# build　docs
+# adoc -> html
 
 ``` bash
 build/build-docs.sh
