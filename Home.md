@@ -1,13 +1,13 @@
 # build
 
 ``` bash
-build/build-product.sh
+build/product/build.sh
 
 ```
 
 # adoc -> html
 
 ``` bash
-build/build-docs.sh
+build/docs/build.sh
 
 ```
